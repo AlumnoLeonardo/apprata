@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Plan de Alimentación Semanal"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lunes: Desayuno con avena, frutas, almuerzo con pollo y ensalada, cena ligera con verduras."
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Martes: Desayuno con yogur y frutos secos, almuerzo con pescado y arroz integral, cena con sopa de verduras."
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Miércoles: Desayuno con pan integral y palta, almuerzo con carne magra y ensalada, cena con ensalada fresca."
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Jueves: Desayuno con batido de frutas, almuerzo con pollo al horno y ensalada, cena con verduras salteadas."
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Viernes: Desayuno con huevos revueltos y pan integral, almuerzo con pescado al vapor y ensalada, cena con sopa ligera."
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sábado: Desayuno con avena y miel, almuerzo con pollo y quinoa, cena con ensalada de atún."
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Domingo: Día libre. Puedes hacer trampa (moderadamente)."
+            android:textStyle="italic"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnVolverMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Volver"
+            android:layout_marginTop="24dp"/>
+    </LinearLayout>
+</ScrollView>
